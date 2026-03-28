@@ -1,0 +1,141 @@
+window.dressCatalog = [
+  {
+    id: 1,
+    name: "Sunset Satin Slip",
+    store: "Myntra",
+    category: "party",
+    price: 3299,
+    style: ["glam", "minimal"],
+    climate: "hot",
+    colors: ["rust", "champagne"],
+    dressCode: "semi-formal",
+    reason: "Soft shine and a clean silhouette make it easy for dinners, birthdays, and rooftop evenings.",
+    link: "https://www.myntra.com/"
+  },
+  {
+    id: 2,
+    name: "Ivory Garden Midi",
+    store: "Ajio",
+    category: "wedding",
+    price: 5899,
+    style: ["romantic", "classic"],
+    climate: "mild",
+    colors: ["ivory", "sage"],
+    dressCode: "festive",
+    reason: "The floral embroidery feels dressed up without overpowering daytime wedding events.",
+    link: "https://www.ajio.com/"
+  },
+  {
+    id: 3,
+    name: "Cityline Shirt Dress",
+    store: "H&M",
+    category: "office",
+    price: 2499,
+    style: ["minimal", "classic"],
+    climate: "mild",
+    colors: ["navy", "beige"],
+    dressCode: "smart casual",
+    reason: "Structured enough for work while staying comfortable for long office days.",
+    link: "https://www2.hm.com/"
+  },
+  {
+    id: 4,
+    name: "Coastal Breeze Maxi",
+    store: "Nykaa Fashion",
+    category: "vacation",
+    price: 3999,
+    style: ["boho", "romantic"],
+    climate: "hot",
+    colors: ["coral", "white"],
+    dressCode: "relaxed",
+    reason: "Breathable fabric and a flowy cut fit beach plans, resorts, and sunny travel days.",
+    link: "https://www.nykaafashion.com/"
+  },
+  {
+    id: 5,
+    name: "Weekend Cotton Tiered Dress",
+    store: "Zara",
+    category: "casual",
+    price: 2790,
+    style: ["minimal", "boho"],
+    climate: "hot",
+    colors: ["olive", "cream"],
+    dressCode: "casual",
+    reason: "An easy everyday option for cafe runs, shopping trips, and relaxed daytime outings.",
+    link: "https://www.zara.com/"
+  },
+  {
+    id: 6,
+    name: "Midnight Sequin Column",
+    store: "Myntra",
+    category: "party",
+    price: 6999,
+    style: ["glam", "bold"],
+    climate: "cool",
+    colors: ["black", "silver"],
+    dressCode: "formal",
+    reason: "A statement pick for cocktail nights, receptions, and evening celebrations.",
+    link: "https://www.myntra.com/"
+  },
+  {
+    id: 7,
+    name: "Rose Occasion Anarkali Dress",
+    store: "Libas",
+    category: "wedding",
+    price: 4499,
+    style: ["romantic", "classic"],
+    climate: "mild",
+    colors: ["rose", "gold"],
+    dressCode: "festive",
+    reason: "Elegant detailing and festive tones make it work well for family functions and wedding events.",
+    link: "https://www.libas.in/"
+  },
+  {
+    id: 8,
+    name: "Boardroom Pleated Midi",
+    store: "Marks & Spencer",
+    category: "office",
+    price: 5499,
+    style: ["classic", "minimal"],
+    climate: "cool",
+    colors: ["charcoal", "berry"],
+    dressCode: "formal",
+    reason: "A refined office dress when the setting needs a sharper and more polished look.",
+    link: "https://www.marksandspencer.in/"
+  },
+  {
+    id: 9,
+    name: "Palm Print Resort Dress",
+    store: "Ajio",
+    category: "vacation",
+    price: 3199,
+    style: ["boho", "bold"],
+    climate: "hot",
+    colors: ["teal", "lime"],
+    dressCode: "relaxed",
+    reason: "Bright prints and lightweight material suit tropical trips and destination lunches.",
+    link: "https://www.ajio.com/"
+  },
+  {
+    id: 10,
+    name: "Soft Knit Day Dress",
+    store: "Uniqlo",
+    category: "casual",
+    price: 1990,
+    style: ["minimal", "classic"],
+    climate: "cool",
+    colors: ["stone", "black"],
+    dressCode: "casual",
+    reason: "A clean, low-effort dress that still looks pulled together for everyday wear.",
+    link: "https://www.uniqlo.com/"
+  }
+];
+
+window.sectionOptions = [
+  { id: "all", label: "All dresses" },
+  { id: "party", label: "Party" },
+  { id: "wedding", label: "Wedding" },
+  { id: "office", label: "Office" },
+  { id: "vacation", label: "Vacation" },
+  { id: "casual", label: "Casual" }
+];

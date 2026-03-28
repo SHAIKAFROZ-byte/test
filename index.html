@@ -1,0 +1,127 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DRIP - AI Fashion Advisor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <nav>
+    <div class="logo">DRIP<span>ai</span></div>
+    <div class="nav-tabs">
+      <button class="nav-tab active" data-mode="browse">Browse</button>
+      <button class="nav-tab" data-mode="describe">Describe</button>
+    </div>
+    <div class="nav-tag">Backend image fetch</div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-eyebrow">AI Fashion Advisor</div>
+    <h1>Wear the right thing, every time.</h1>
+    <p>Browse by section or describe the situation. The backend now fetches live image candidates from shopping sites and returns image-backed recommendations.</p>
+  </header>
+
+  <main class="main">
+    <section class="news-section">
+      <div class="results-header">
+        <div>
+          <p class="section-label">Fashion News</p>
+          <h2>Latest fashion signals</h2>
+        </div>
+        <div class="toolbar-group">
+          <div class="nav-tabs news-tabs">
+            <button class="nav-tab active" data-news-range="week">This Week</button>
+            <button class="nav-tab" data-news-range="month">This Month</button>
+            <button class="nav-tab" data-news-range="trends">2026 Trends</button>
+          </div>
+        </div>
+      </div>
+      <div class="notice" id="news-notice"></div>
+      <div class="rail-shell">
+        <button class="rail-button rail-button-side rail-button-left" data-rail-target="news-grid" data-direction="left" aria-label="Scroll news left">‹</button>
+        <div class="news-grid rail-grid" id="news-grid"></div>
+        <button class="rail-button rail-button-side rail-button-right" data-rail-target="news-grid" data-direction="right" aria-label="Scroll news right">›</button>
+      </div>
+    </section>
+
+    <section class="panel active" id="browse-panel">
+      <p class="section-label">Who are you shopping for?</p>
+      <div class="filter-row" id="gender-row">
+        <button class="filter-chip active" data-gender="women">Women</button>
+        <button class="filter-chip" data-gender="men">Men</button>
+        <button class="filter-chip" data-gender="kids">Kids</button>
+        <button class="filter-chip" data-gender="unisex">Unisex</button>
+      </div>
+
+      <p class="section-label">Pick a category</p>
+      <div class="category-grid" id="category-grid"></div>
+
+      <div class="budget-row">
+        <div class="budget-header">
+          <span class="budget-label">Budget</span>
+          <span class="budget-value" id="browse-budget-value">Rs. 4,000</span>
+        </div>
+        <input type="range" min="500" max="20000" step="500" value="4000" id="browse-budget">
+      </div>
+
+      <button class="btn-primary" id="browse-submit">Find outfits</button>
+    </section>
+
+    <section class="panel" id="describe-panel">
+      <div class="describe-box">
+        <textarea id="situation-input" rows="5" placeholder="Example: rooftop birthday dinner at night, bold but elegant, under 5000"></textarea>
+        <div class="chip-list">
+          <button class="mini-chip" data-fill="college fest at night, bold and glamorous look for a woman">College Fest</button>
+          <button class="mini-chip" data-fill="wedding guest, elegant evening look for a woman">Wedding</button>
+          <button class="mini-chip" data-fill="corporate interview, polished office outfit">Interview</button>
+          <button class="mini-chip" data-fill="beach vacation, relaxed and colourful look">Beach</button>
+        </div>
+      </div>
+
+      <div class="budget-row">
+        <div class="budget-header">
+          <span class="budget-label">Max Budget</span>
+          <span class="budget-value" id="describe-budget-value">Rs. 4,000</span>
+        </div>
+        <input type="range" min="500" max="20000" step="500" value="4000" id="describe-budget">
+      </div>
+
+      <button class="btn-primary" id="describe-submit">Ask AI</button>
+    </section>
+
+    <section class="loading" id="loading">
+      <div class="spinner"></div>
+      <p id="loading-text">Finding the best outfits for you...</p>
+    </section>
+
+    <section class="results" id="results">
+      <div class="results-header">
+        <div>
+          <p class="section-label">Results</p>
+          <h2 id="results-title">Recommendations</h2>
+        </div>
+        <span class="results-count" id="results-count"></span>
+      </div>
+
+      <div class="summary-card">
+        <p class="summary-label">AI Stylist</p>
+        <p id="summary-text"></p>
+        <div class="tips" id="tips"></div>
+      </div>
+
+      <div class="notice" id="backend-notice"></div>
+      <div class="rail-shell">
+        <button class="rail-button rail-button-side rail-button-left" data-rail-target="product-grid" data-direction="left" aria-label="Scroll products left">‹</button>
+        <div class="product-grid rail-grid" id="product-grid"></div>
+        <button class="rail-button rail-button-side rail-button-right" data-rail-target="product-grid" data-direction="right" aria-label="Scroll products right">›</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="./client.js"></script>
+</body>
+</html>
